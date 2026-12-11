@@ -1,0 +1,32 @@
+{
+  "name": "three-js-intro",
+  "version": "0.0.1",
+  "description": "Sandbox for learning Three JS",
+  "homepage": "https://github.com/SubDynamics/three-js-intro#readme",
+  "bugs": {
+    "url": "https://github.com/SubDynamics/three-js-intro/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SubDynamics/three-js-intro.git"
+  },
+  "license": "AGPL-3.0",
+  "author": "Alex Wilson",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "lint": "eslint src",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.2.0",
+    "prettier": "^3.10.2",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.75.0",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}
