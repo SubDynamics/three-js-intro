@@ -1,6 +1,6 @@
 import * as THREE from 'three';
 
-const FOV_DEGREES = 75;
+const FOV_DEGREES = 45;
 const NEAR_VAL = 0.1;
 const FAR_VAL = 1000;
 
@@ -21,8 +21,18 @@ const material = new THREE.MeshBasicMaterial({ color: '#00FF00' });
 const cube = new THREE.Mesh(geometry, material);
 scene.add(cube);
 
-const CAMERA_POSITION_Z = 5;
-camera.position.z = CAMERA_POSITION_Z;
+const CAMERA_POSITION_Z = 100;
+camera.position.set(0, 0, CAMERA_POSITION_Z);
+camera.lookAt(0, 0, 0);
+
+const lineMaterial = new THREE.LineBasicMaterial({ color: '#ff00ff' });
+const points = [];
+points.push(new THREE.Vector3(-10, 0, 0));
+points.push(new THREE.Vector3(0, 10, 0));
+points.push(new THREE.Vector3(10, 0, 0));
+const lineGeometry = new THREE.BufferGeometry().setFromPoints(points);
+const line = new THREE.Line(lineGeometry, lineMaterial);
+scene.add(line);
 
 function animate(time: number): void {
   const timeDeltaX = 2000;
